@@ -1,0 +1,73 @@
+import type {Opportunity} from '../types';
+
+/**
+ * Curated directory of internships, hackathons, fellowships, and scholarships for students.
+ */
+export const CURATED_OPPORTUNITIES: Opportunity[] = [
+  {
+    id: 'opp-1',
+    title: 'Summer Software Engineering Intern (Frontend)',
+    organization: 'LinearCraft Labs',
+    category: 'internship',
+    workMode: 'remote',
+    deadline: '2027-01-31',
+    stipendOrAward: '$42/hr',
+    requiredSkills: ['TypeScript', 'React', 'Testing'],
+    url: 'https://example.org/opportunities/linearcraft-frontend-intern',
+  },
+  {
+    id: 'opp-2',
+    title: 'Applied AI Builders Hackathon',
+    organization: 'Campus Tech Collective',
+    category: 'hackathon',
+    workMode: 'hybrid',
+    deadline: '2027-01-18',
+    stipendOrAward: '$10,000 prize pool',
+    requiredSkills: ['TypeScript', 'APIs', 'Python'],
+    url: 'https://example.org/opportunities/applied-ai-hackathon',
+  },
+  {
+    id: 'opp-3',
+    title: 'Cloud Infrastructure Fellowship',
+    organization: 'OpenStack Student Guild',
+    category: 'fellowship',
+    workMode: 'remote',
+    deadline: '2027-02-15',
+    stipendOrAward: '$5,500 stipend',
+    requiredSkills: ['Node.js', 'CI/CD', 'SQL'],
+    url: 'https://example.org/opportunities/cloud-fellowship',
+  },
+  {
+    id: 'opp-4',
+    title: 'First-Gen Builders STEM Scholarship',
+    organization: 'Horizon Education Fund',
+    category: 'scholarship',
+    workMode: 'remote',
+    deadline: '2027-03-01',
+    stipendOrAward: '$4,000 award',
+    requiredSkills: ['Communication', 'User Research'],
+    url: 'https://example.org/opportunities/first-gen-stem-scholarship',
+  },
+  {
+    id: 'opp-5',
+    title: 'Data & Analytics Engineering Co-op',
+    organization: 'CivicPulse Data',
+    category: 'internship',
+    workMode: 'onsite',
+    deadline: '2027-02-10',
+    stipendOrAward: '$38/hr',
+    requiredSkills: ['Python', 'SQL', 'Data Modeling'],
+    url: 'https://example.org/opportunities/civicpulse-coop',
+  },
+  {
+    id: 'opp-6',
+    title: 'Product & Design Sprint Weekend',
+    organization: 'Northstar University Hub',
+    category: 'hackathon',
+    workMode: 'onsite',
+    deadline: '2027-01-25',
+    stipendOrAward: '$3,500 prize pool',
+    requiredSkills: ['Prototyping', 'User Research', 'Accessibility'],
+    url: 'https://example.org/opportunities/product-design-sprint',
+  },
+];

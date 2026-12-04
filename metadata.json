@@ -1,0 +1,6 @@
+{
+  "name": "PathPilot",
+  "description": "AI-powered career navigator, skill-gap analyzer, personalized learning roadmap, daily streak tracker, and curated opportunities hub for students.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
